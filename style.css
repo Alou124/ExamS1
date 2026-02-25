@@ -1,0 +1,92 @@
+ section{
+            border: 2px solid;
+            width: 35%;
+            margin-left: 25%;
+              
+        }
+        h4{
+            background-color: lightgray;
+            text-align: center;
+            padding:10px;
+    
+        }
+        #infos{
+            color: rgb(10, 45, 66);
+            font-weight: bold;
+            background-color: rgb(184, 217, 228);
+            padding: 20px;
+            border-radius: 3px;
+            margin: 5%;
+            margin-left: 10px;
+            margin-right: 10px;
+            
+        }
+        i{
+            padding: 10px;
+            border-radius: 5px;
+            box-sizing: border-box;
+            margin: 10px;
+            margin-left: 15%;
+            background-color: lightgray;
+            margin-right: 1px;
+        }
+        #IN{
+            width: 70%;
+            padding: 10px;
+            border-radius: 5px;
+            box-sizing: border-box;
+            margin: 10px;
+            margin-right: 25%;
+            margin-left: 0px;
+        }
+        #IN1{
+            width: 70%;
+            padding: 10px;
+            border-radius: 5px;
+            box-sizing: border-box;
+            margin: 10px;
+            margin-right: 25%;
+            margin-left: 0px;
+        }
+        .btn{
+            margin-top: 0px;
+            margin-left: 53%;
+            padding: 5%;    
+        }
+         button{
+            color: white;
+            padding: 5px;
+            border-radius: 3px;
+        }
+        .btn button{
+            background-color: rgb(64, 115, 224); 
+            border: 1px solid rgb(62, 95, 202);
+        }
+        #btn1 {
+            color: white;
+            background-color: orange;
+            margin-left: 7%;
+            border: orange;
+        }
+        #btn2 {
+            background-color: blue;
+            margin-left: 2px;
+            border: blue;
+        }
+        a{
+            background-color: green;
+            border: 1px solid ;
+            border-radius: 4px;
+            font-weight: normal ;
+            margin-left: 2px;
+            color: white;
+            text-decoration: none;
+        }
+        .btns {
+            background-color: rgb(240, 240, 240);
+            display: flex;
+            padding: 8px;
+        }
+        .emoji{
+            display: flex;
+        }
